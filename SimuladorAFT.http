@@ -1,0 +1,6 @@
+@SimuladorAFT_HostAddress = http://localhost:5056
+
+GET {{SimuladorAFT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

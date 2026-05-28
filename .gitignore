@@ -1,0 +1,25 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Secretos y configuración local
+appsettings.Local.json
+appsettings.Development.json
+secrets.json
+
+# Variables de entorno
+.env
+*.env
+
+# Publicación
+publish/
+*.pubxml
+
+# Logs
+*.log
+logs/
